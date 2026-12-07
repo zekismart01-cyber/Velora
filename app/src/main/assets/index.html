@@ -1,6 +1,119 @@
 <!doctype html><html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VELORA Wellness</title>
 <style>
 :root{--bg:#f3f1eb;--card:#fff;--ink:#17211b;--muted:#72766f;--line:#dedfd7;--green:#274437;--soft:#e6ebe4}*{box-sizing:border-box}body{margin:0;background:#d8d8d1;font-family:system-ui,sans-serif;color:var(--ink)}.app{max-width:430px;min-height:100vh;margin:auto;background:var(--bg);padding-bottom:82px}header{padding:22px 20px 10px;display:flex;justify-content:space-between}.brand{letter-spacing:3px}.brand small{display:block;font-size:8px;letter-spacing:2px;color:var(--muted)}.date{font-size:11px;color:var(--muted)}.screen{display:none;padding:10px 20px}.screen.active{display:block}h1{font-size:29px;line-height:1.08}h2{font-size:21px}p{font-size:13px;line-height:1.5;color:var(--muted)}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:16px;margin:10px 0}.row{display:flex;align-items:center;justify-content:space-between;gap:12px}.label{font-size:9px;letter-spacing:1.3px;text-transform:uppercase;color:var(--muted)}.value{font-size:14px;font-weight:700}.hero{background:linear-gradient(145deg,#e2e9e0,#cbd6cc);border-radius:24px;padding:20px}.mark{font-size:52px;font-weight:300}.progress{height:8px;background:#d9ddd7;border-radius:20px}.progress span{display:block;height:100%;width:60%;background:var(--green);border-radius:20px}.btn{border:0;border-radius:12px;padding:11px 14px;font-weight:650;font-size:11px}.primary{background:var(--green);color:white}.ghost{background:var(--soft)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}.tile{background:#fff;border:1px solid var(--line);border-radius:18px;padding:15px;min-height:105px}.tile b{font-size:13px}.tile small{display:block;color:var(--muted);margin-top:7px}.event{display:flex;gap:12px;padding:13px 0;border-bottom:1px solid var(--line)}.time{width:55px;font-weight:750;font-size:12px}.event h3{margin:0;font-size:13px}.event p{margin:3px 0;font-size:11px}.input{width:100%;padding:12px;border:1px solid var(--line);border-radius:12px;background:#fafaf7;margin:5px 0;font-size:12px}.textarea{min-height:120px}.routine{display:flex;align-items:center;gap:12px;padding:14px;background:#fff;border:1px solid var(--line);border-radius:16px;margin:9px 0}.ico{width:40px;height:40px;border-radius:13px;background:var(--soft);display:grid;place-items:center}.routine b{font-size:13px}.routine small{display:block;color:var(--muted);margin-top:3px}.check{width:21px;height:21px;border:1px solid #bbb;border-radius:50%;margin-left:auto}.check.done{background:var(--green);border-color:var(--green)}.reminder{background:#17211b;color:#fff;border-radius:18px;padding:15px;margin:12px 0}.reminder p{color:#cbd4cd}.nav{position:fixed;bottom:0;left:50%;transform:translateX(-50%);width:min(430px,100%);height:76px;background:#fffffff2;border-top:1px solid var(--line);display:flex;justify-content:space-around;align-items:center}.nav button{background:none;border:0;color:#888;padding:7px}.nav button.active{color:#17211b}.nav span{display:block;text-align:center;font-size:19px}.nav small{font-size:9px}.toast{position:fixed;bottom:90px;left:50%;transform:translate(-50%,15px);background:#17211b;color:#fff;padding:11px 15px;border-radius:13px;font-size:11px;opacity:0}.toast.show{opacity:1;transform:translate(-50%,0)}
+
+/* VELORA LIQUID GLASS */
+body {
+  background: radial-gradient(ellipse at top left, #e8ece5, transparent 45%), #d4d9d2;
+}
+
+.app {
+  background: rgba(243,241,235,.86);
+  backdrop-filter: blur(24px);
+  -webkit-backdrop-filter: blur(24px);
+}
+
+header {
+  position: sticky;
+  top: 0;
+  z-index: 4;
+  background: rgba(247,247,241,.68);
+  backdrop-filter: blur(24px) saturate(160%);
+  -webkit-backdrop-filter: blur(24px) saturate(160%);
+  border-bottom: 1px solid rgba(255,255,255,.7);
+}
+
+.card, .tile, .routine {
+  background: rgba(255,255,255,.55);
+  border: 1px solid rgba(255,255,255,.85);
+  box-shadow: 0 12px 34px rgba(35,53,41,.09);
+  backdrop-filter: blur(18px) saturate(145%);
+  -webkit-backdrop-filter: blur(18px) saturate(145%);
+}
+
+.hero {
+  background: linear-gradient(135deg,rgba(230,239,229,.85),rgba(194,211,198,.7));
+  border: 1px solid rgba(255,255,255,.85);
+  box-shadow: inset 0 1px 0 rgba(255,255,255,.8), 0 15px 35px rgba(39,68,55,.1);
+}
+
+.reminder {
+  background: linear-gradient(135deg,rgba(23,33,27,.94),rgba(39,68,55,.88));
+  border: 1px solid rgba(255,255,255,.2);
+  box-shadow: 0 14px 32px rgba(23,33,27,.17);
+  backdrop-filter: blur(20px);
+}
+
+.nav {
+  height: 84px;
+  background: rgba(250,250,246,.72);
+  border: 1px solid rgba(255,255,255,.85);
+  border-bottom: 0;
+  box-shadow: 0 -10px 36px rgba(28,44,34,.12);
+  backdrop-filter: blur(26px) saturate(170%);
+  -webkit-backdrop-filter: blur(26px) saturate(170%);
+}
+
+.nav span {
+  font-size: 27px;
+  line-height: 30px;
+}
+
+.nav small {
+  font-size: 10px;
+}
+
+.tile {
+  min-height: 116px;
+  padding: 18px;
+}
+
+.tile b { font-size: 14px; }
+
+.ico {
+  width: 48px;
+  height: 48px;
+  border-radius: 16px;
+  font-size: 22px;
+  background: rgba(220,231,220,.75);
+  border: 1px solid white;
+}
+
+.routine { padding: 15px; }
+
+.mark { font-size: 64px; }
+
+.btn {
+  border: 1px solid rgba(255,255,255,.4);
+  box-shadow: 0 5px 15px rgba(30,50,37,.1);
+  backdrop-filter: blur(12px);
+}
+
+.primary {
+  background: linear-gradient(135deg,#315744,#203c2e);
+  color: white;
+}
+
+.ghost {
+  background: rgba(225,234,225,.75);
+}
+
+.input {
+  background: rgba(255,255,255,.58);
+  border: 1px solid rgba(255,255,255,.9);
+  backdrop-filter: blur(12px);
+}
+
+.check {
+  width: 25px;
+  height: 25px;
+}
+
+.toast {
+  background: rgba(23,33,27,.9);
+  border: 1px solid rgba(255,255,255,.25);
+  backdrop-filter: blur(18px);
+  }
 </style></head><body><div class="app">
 <header><div class="brand">VELORA <small>WELLNESS</small></div><div class="date" id="date"></div></header>
 <section id="home" class="screen active"><div class="hero"><div class="mark">V</div><h1>Plan your day.<br>Live with intention.</h1><p>Your routines, events, notes and wellness goals in one calm space.</p></div>
