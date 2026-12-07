@@ -37,7 +37,21 @@ h1{font-size:29px;line-height:1.08;margin:12px 0}h2{font-size:21px;margin:12px 0
 body[data-theme="dark"]{color-scheme:dark;--bg:#111813;--surface:rgba(34,45,37,.76);--ink:#edf1eb;--muted:#aab4aa;--line:rgba(255,255,255,.13);--green:#9bb9a2;--soft:rgba(93,119,99,.25);--page:#090e0b;background:radial-gradient(ellipse at 12% 4%,#1c2a20 0,transparent 44%),radial-gradient(ellipse at 90% 85%,#18251d 0,transparent 40%),#090e0b}
 body[data-theme="dark"] .app{background:rgba(17,24,19,.55)}body[data-theme="dark"] header{background:rgba(18,27,21,.78);border-color:var(--line)}body[data-theme="dark"] .hero{background:linear-gradient(145deg,rgba(48,69,54,.92),rgba(28,43,33,.9));border-color:var(--line)}body[data-theme="dark"] .card,body[data-theme="dark"] .tile,body[data-theme="dark"] .routine{background:var(--surface);border-color:var(--line);box-shadow:0 12px 32px rgba(0,0,0,.2)}body[data-theme="dark"] .input{background:rgba(8,14,10,.6);color:var(--ink);border-color:var(--line)}body[data-theme="dark"] .ico{background:rgba(113,145,119,.18);border-color:var(--line)}body[data-theme="dark"] .theme-choice{color:var(--ink)}body[data-theme="dark"] .theme-choice.selected{background:rgba(132,174,140,.17);border-color:#9bb9a2}body[data-theme="dark"] .ghost{color:var(--ink)}
 @media(min-width:600px){.app{min-height:calc(100vh - 40px);margin:20px auto;border-radius:28px;overflow:hidden}.nav{bottom:32px}}
-</style>
+/* Keep the navigation dock fixed to the screen */
+.nav {
+    position: fixed !important;
+    left: 50% !important;
+    bottom: calc(16px + env(safe-area-inset-bottom)) !important;
+    transform: translateX(-50%);
+    width: calc(100% - 28px);
+    max-width: 460px;
+    z-index: 9999;
+}
+
+/* Leave room for the dock */
+body {
+    padding-bottom: 110px;
+  }</style>
 </head>
 <body>
 <div class="app">
